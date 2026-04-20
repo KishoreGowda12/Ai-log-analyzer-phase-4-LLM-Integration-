@@ -1,0 +1,17 @@
+paths:
+  log_root: "/Users/kishoregowdaa/Desktop/LogSpace"
+  vector_store: "./data/vectors"
+  knowledge_base: "./data/kb/fixes.json"
+  
+embedding:
+  model_name: "all-MiniLM-L6-v2"
+  chunk_size: 500
+  chunk_overlap: 50
+  
+retrieval:
+  top_k: 5
+  similarity_threshold: 0.7
+  
+ui:
+  max_log_display: 7000 
+  ipc_log_path: ipc/log
